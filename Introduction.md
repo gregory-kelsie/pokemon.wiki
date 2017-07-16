@@ -5,3 +5,4 @@ The introduction to Pokemon World comes right after the login screen for an acco
 * Allow you to choose your starter Pokemon
 * Give you the PokeNav, the main device for the adventure
 
+![](https://github.com/gregory-kelsie/pokemon/blob/master/Screenshots/introduction.png)
