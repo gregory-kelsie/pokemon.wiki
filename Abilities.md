@@ -1,17 +1,19 @@
-<p>Overgrow - 100%</p>
-Chlorophyll - 100%
-Blaze - 100%
-Solar Power - 100%
-Torrent - 100%
-Rain Dish - 100%
-Shield Dust - 1%
-Run Away - 1%
-Shed Skin - 100%
-Compound Eyes - 0%
-Tinted Lens 100%
-Swarm - 100%
-Sniper - 100%
-Adaptability - 100%
-Keen Eye - 100%
-Tangled Feet - 100%
-Big Pecks - 100%
+<ol>
+<li>Overgrow - 100%</li>
+<li>Chlorophyll - 100%</li>
+<li>Blaze - 100%</li>
+<li>Solar Power - 100%</li>
+<li>Torrent - 100%</li>
+<li>Rain Dish - 100%</li>
+<li>Shield Dust - 1%</li>
+<li>Run Away - 1%</li>
+<li>Shed Skin - 100%</li>
+<li>Compound Eyes - 0%</li>
+<li>Tinted Lens 100%</li>
+<li>Swarm - 100%</li>
+<li>Sniper - 100%</li>
+<li>Adaptability - 100%</li>
+<li>Keen Eye - 100%</li>
+<li>Tangled Feet - 100%</li>
+<li>Big Pecks - 100%</li>
+</ol>
