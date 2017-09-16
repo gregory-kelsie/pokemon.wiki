@@ -1,4 +1,4 @@
-<h1>Abilities</h1>
+<h1>Progression</h1>
 <ul>
 <li>Overgrow - 100%</li>
 <li>Chlorophyll - 100%</li>
@@ -6,7 +6,7 @@
 <li>Solar Power - 100%</li>
 <li>Torrent - 100%</li>
 <li>Rain Dish - 100%</li>
-<li>Shield Dust - 1%</li>
+<li>Shield Dust - 10%</li>
 <li>Run Away - 1%</li>
 <li>Shed Skin - 100%</li>
 <li>Compound Eyes - 0%</li>
@@ -36,6 +36,49 @@
 <li>Sheer Force - 0%</li>
 <li>Cute Charm - 0%</li>
 <li>Magic Guard - 50%</li>
+<li>Unaware - 0%</li>
+<li>Flash Fire - 0%</li>
+<li>Drought - 100%</li>
+<li>Snow Warning - 100%</li>
+<li>Competitive - 0%</li>
+<li>Frisk - 0%</li>
+<li>Inner Focus - 100%</li>
+<li>Infiltrator - 0%</li>
+<li>Stench - 0%</li>
+<li>Effect Spore - 100%</li>
+<li>Dry Skin - 100%</li>
+<li>Damp - 50%</li>
+<li>Wonder Skin - 0%</li>
+<li>Arena Trap - 0%</li>
+<li>Sand Force - 100%</li>
+<li>Tangling Hair - 0%</li>
+<li>Pickup - 0%</li>
+<li>Technician - 0%</li>
+<li>Rattled - 1%</li>
+<li>Limber - 0%</li>
+<li>Fur Coat - 0%</li>
+<li>Cloud Nine - 100%</li>
+<li>Swift Swim - 100%</li>
+<li>Vital Spirit - 0%</li>
+<li>Anger Point - 0%</li>
+<li>Defiant - 0%</li>
+<li>Justified - 0%</li>
+<li>Water Absorb - 100%</li>
+<li>Synchronize - 0%</li>
+<li>Trace - 0%</li>
+<li>Steadfast - 0%</li>
+<li>Clear Body - 0%</li>
+<li>Liquid Ooze - 0%</li>
+<li>Rain Dish - 100%</li>
+<li>Rock Head - 100%</li>
+<li>Sturdy - 100%</li>
+<li>Magnet Pull - 0%</li>
+<li>Galvanize - 0%</li>
+<li>Flame Body - 100%</li>
+<li>Oblivious - 0%</li>
+<li>Own Tempo - 100%</li>
+<li>Regenerator - 0%</li>
+<li>Shell Armor - 100%</li>
 </ul>
 
 <h1>Abilities That Won't Show Up until Doubles</h1>
