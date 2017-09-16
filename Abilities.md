@@ -1,4 +1,4 @@
-<ol>
+<ul>
 <li>Overgrow - 100%</li>
 <li>Chlorophyll - 100%</li>
 <li>Blaze - 100%</li>
@@ -16,4 +16,4 @@
 <li>Keen Eye - 100%</li>
 <li>Tangled Feet - 100%</li>
 <li>Big Pecks - 100%</li>
-</ol>
+</ul>
