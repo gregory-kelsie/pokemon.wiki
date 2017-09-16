@@ -43,6 +43,13 @@
 <li>Shell Armor - 100%</li>
 <li>Hydration - 100%</li>
 <li>Icy Body - 100%</li>
+<li>Drizzle - 100%</li>
+<li>Battle Armor - 100%</li>
+<li>Volt Absorb - 100%</li>
+<li>Motor Drive - 100%</li>
+<li>Solid Rock - 100%</li>
+<li>Quick Feet - 100%</li>
+
 </ul>
 
 <h3>WIP Abilities</h3>
@@ -51,8 +58,11 @@
 <li>Overcoat - 50%</li>
 <li>Damp - 50%</li>
 <li>Magic Guard - 50%</li>
-<li>Unnerve - 10%</li>
+<li>Unnerve - 5%</li>
 <li>Shield Dust - 10%</li>
+<li>Pressure - 5%</li>
+<li>Immunity - 20%</li>
+<li>Leaf Guard - 20%</li>
 </ul>
 
 <h3>In-Game But no Implementation</h3>
@@ -62,6 +72,7 @@
 <li>Rattled - 1%</li>
 <li>Rivalry - 1%</li>
 <li>Run Away - 1%</li>
+<li>Mold Breaker -1%</li>
 </ul>
 
 <h3>No Implementation Yet</h3>
