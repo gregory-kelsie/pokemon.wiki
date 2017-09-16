@@ -1,4 +1,4 @@
-Overgrow - 100%
+<p>Overgrow - 100%</p>
 Chlorophyll - 100%
 Blaze - 100%
 Solar Power - 100%
